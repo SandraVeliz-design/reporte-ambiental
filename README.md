@@ -6,7 +6,11 @@ Proyecto de investigación aplicada de **Sandra Veliz**. Es un prototipo con **d
 
 ## Video
 
-[Ver la demostración con voz y subtítulos (92 segundos)](docs/video-reporte-ambiental.mp4)
+Demostración con voz y subtítulos, 92 segundos.
+
+https://github.com/user-attachments/assets/fff41ba9-a53a-4348-b069-d004dafab936
+
+Si no se reproduce, [descarga el video](docs/video-reporte-ambiental.mp4).
 
 ## Objetivo
 
