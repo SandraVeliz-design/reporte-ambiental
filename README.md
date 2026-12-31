@@ -4,6 +4,8 @@ Aplicación web para registrar residuos orgánicos, inventariar áreas verdes, s
 
 Proyecto de investigación aplicada de **Sandra Veliz**. Es un prototipo con **datos inventados**: no usa información de ninguna municipalidad ni de vecinos.
 
+**[Probar la aplicación](https://sandraveliz-design.github.io/reporte-ambiental/)**. Se abre en el navegador, sin instalar nada. Lo que registres queda solo en tu navegador.
+
 ## Video
 
 Demostración con voz y subtítulos, 92 segundos.
